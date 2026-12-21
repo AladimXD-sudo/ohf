@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OHF — Lista Completa de Peças &amp; Consultoria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#0D1B2A; --card:#16263A; --amber:#E8A838; --cyan:#60A5FA; --green:#16A34A; --txt:#F0F4F8; --muted:#94A3B8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body {
+      background: var(--bg);
+      color: var(--txt);
+      font-family: 'Inter', sans-serif;
+      background-image:
+        linear-gradient(to right, rgba(96,165,250,0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(96,165,250,0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
+      padding: 20px 14px 48px;
+    }
+    .wrap { max-width: 580px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+    header { text-align: center; padding: 14px 8px; }
+    .badge {
+      display: inline-block; background: var(--amber); color: #0F172A;
+      font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 11px;
+      padding: 5px 12px; border-radius: 999px; margin-bottom: 10px;
+    }
+    h1 { font-size: 24px; font-weight: 900; line-height: 1.15; }
+    header p { color: var(--muted); font-size: 14px; margin-top: 8px; line-height: 1.45; }
+    .consult-card {
+      background: linear-gradient(135deg, #1E293B 0%, #0F2942 100%);
+      border: 1.5px solid var(--amber);
+      border-radius: 16px; padding: 18px; text-align: center;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+    }
+    .consult-card h2 { font-size: 18px; color: var(--amber); margin-bottom: 6px; }
+    .consult-card p { font-size: 13px; color: var(--txt); opacity: 0.9; line-height: 1.45; margin-bottom: 12px; }
+    .btn-consult {
+      display: inline-block; background: var(--amber); color: #0F172A; text-decoration: none;
+      font-weight: 900; font-size: 14px; padding: 12px 22px; border-radius: 10px;
+    }
+    section h3 {
+      font-size: 13px; font-family: 'JetBrains Mono', monospace; color: var(--cyan);
+      text-transform: uppercase; letter-spacing: 0.05em; margin: 10px 0 10px;
+    }
+    .item {
+      background: var(--card); border: 1px solid rgba(96,165,250,0.22);
+      border-radius: 12px; padding: 13px 14px; margin-bottom: 10px;
+    }
+    .item-title { font-weight: 700; font-size: 15px; }
+    .item-meta { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); margin: 4px 0 10px; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      font-size: 12px; font-weight: 700; text-decoration: none;
+      padding: 7px 12px; border-radius: 8px; display: inline-block;
+    }
+    .btn-ml { background: #FFE600; color: #111827; }
+    .btn-ali { background: #FF4747; color: #FFFFFF; }
+    .tag {
+      display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 10px;
+      padding: 2px 7px; border-radius: 6px; margin-left: 6px;
+      background: rgba(22,163,74,0.2); color: #86EFAC; vertical-align: middle;
+    }
+    .tip {
+      background: rgba(22,163,74,0.12); border: 1px solid rgba(22,163,74,0.4);
+      border-radius: 12px; padding: 12px 14px; font-size: 13px; color: #DCFCE7; line-height: 1.45;
+    }
+    footer { text-align: center; font-size: 11px; color: var(--muted); margin-top: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">PROJETO OHF • 30 LINKS OFICIAIS</div>
+      <h1>Impressora 3D + Laser<br/>Controlada por Celular Velho</h1>
+      <p>Toda a arquitetura da OHF com os links mais baratos do <strong>Mercado Livre</strong> e <strong>AliExpress</strong> (priorizando kits para economizar).</p>
+    </header>
+
+    <div class="consult-card">
+      <h2>🛠️ Consultoria OHF (Ajuda na Montagem)</h2>
+      <p>Dúvidas simples eu respondo de graça nos vídeos! Travou no Klipper no celular, fiação da SKR ou calibração? Agende uma consultoria direta comigo.</p>
+      <a class="btn-consult" href="https://wa.me/55SEUNUMEROAQUI?text=Ol%C3%A1%20Victor!%20Quero%20saber%20sobre%20a%20consultoria%20da%20impressora%203D%20OHF." target="_blank" rel="noopener">Agendar Consultoria no WhatsApp</a>
+    </div>
+
+    <div class="tip">
+      <strong>Dica de ouro:</strong> peças <strong>leves</strong> (motores kit, BMG, E3D V6, heatbreak, parafusos) compensam no <strong>AliExpress Choice</strong>. Peças <strong>pesadas</strong> (fonte 24V, perfil 2020, mesa e PETG) vencem no <strong>Mercado Livre</strong> pelo frete rápido.
+    </div>
+
+    <section>
+      <h3>1. Estrutura e Mecânica</h3>
+      <div class="item">
+        <div class="item-title">Perfil Alumínio V-Slot 2020 <span class="tag">ML ~R$ 30</span></div>
+        <div class="item-meta">Alternativa mais barata e fácil que trilho de placa solar</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/2ckzsRt" target="_blank" rel="noopener">Mercado Livre (500mm)</a>
+          <a class="btn btn-ali" href="https://s.click.aliexpress.com/e/_c3HcfLzL" target="_blank" rel="noopener">AliExpress (1/4un)</a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-title">Kit Eixo Z — Fuso T8 + Acoplamento + Mancal</div>
+        <div class="item-meta">Na OHF: 2× fusos T8 + porcas + acoplamentos + eixos 8mm/SK8/LM8UU</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/1tPU9ht" target="_blank" rel="noopener">Mercado Livre (~R$ 107)</a>
+          <a class="btn btn-ali" href="https://s.click.aliexpress.com/e/_c3pKNtRJ" target="_blank" rel="noopener">AliExpress (Kit T8)</a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-title">Correia GT2 6mm + Polias 20 Dentes (Kit)</div>
+        <div class="item-meta">ML: 3,5m + 3 polias (~R$ 78) • Ali: 2m + 2 polias + molas</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/1PK1mEx" target="_blank" rel="noopener">Mercado Livre</a>
+          <a class="btn btn-ali" href="https://s.click.aliexpress.com/e/_c3kBXSED" target="_blank" rel="noopener">AliExpress</a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-title">Kit Parafusos Allen + Porcas M3/M4/M5</div>
+        <div class="item-meta">ML: 500 unid. inox (~R$ 78) • Ali: 880 unid.</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/2FpfZxq" target="_blank" rel="noopener">Mercado Livre</a>
+          <a class="btn btn-ali" href="https://s.click.aliexpress.com/e/_c4TqLmLF" target="_blank" rel="noopener">AliExpress</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h3>2. Motores, Extrusão e Aquecimento</h3>
+      <div class="item">
+        <div class="item-title">Motores de Passo NEMA 17 (X, Y, 2× Z, Extrusora) <span class="tag">KIT ALI</span></div>
+        <div class="item-meta">ML: ~R$ 59/unid • AliExpress: kit com 5 unidades (maior economia!)</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/2P4E8PT" target="_blank" rel="noopener">Mercado Livre (unid.)</a>
+          <a class="btn btn-ali" href="https://s.click.aliexpress.com/e/_c3JcjAMz" target="_blank" rel="noopener">AliExpress (kit 5)</a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-title">Extrusora Direct Drive BMG Dual Drive</div>
+        <div class="item-meta">ML: ~R$ 129 • AliExpress: menor preço</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/1AnRDxN" target="_blank" rel="noopener">Mercado Livre</a>
+          <a class="btn btn-ali" href="https://s.click.aliexpress.com/e/_c3etgtjJ" target="_blank" rel="noopener">AliExpress</a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-title">Hotend E3D V6 Completo 24V (Bico 0,4 mm)</div>
+        <div class="item-meta">Já inclui cartucho aquecedor e termistor • ML: ~R$ 66</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/21FnCzK" target="_blank" rel="noopener">Mercado Livre</a>
+          <a class="btn btn-ali" href="https://s.click.aliexpress.com/e/_c3cnWvY1" target="_blank" rel="noopener">AliExpress</a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-title">Heatbreak Bimetálico E3D V6 (Titânio + Cobre)</div>
+        <div class="item-meta">Essencial para imprimir PETG sem entupir • ML: ~R$ 24</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/27PamEv" target="_blank" rel="noopener">Mercado Livre</a>
+          <a class="btn btn-ali" href="https://s.click.aliexpress.com/e/_c4pLi5Yh" target="_blank" rel="noopener">AliExpress</a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-title">Mesa Aquecida 235×235 mm 24V 220W</div>
+        <div class="item-meta">ML: ~R$ 384 (Polisi Ender 3 V2) • Opção importada menor custo</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/2ciCvMN" target="_blank" rel="noopener">Mercado Livre</a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-title">Kit 2× Ventoinhas Cooler 4010 24V <span class="tag">ML ~R$ 28</span></div>
+        <div class="item-meta">Resfriamento de hotend e peça</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/21hycZu" target="_blank" rel="noopener">Mercado Livre (kit 2)</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h3>3. Eletrônica, Controle (Celular Velho) &amp; Laser</h3>
+      <div class="item">
+        <div class="item-title">Placa BTT SKR Mini E3 V3.0 (TMC2209 integrados)</div>
+        <div class="item-meta">Drivers silenciosos soldados • ML: ~R$ 299</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/2nM82su" target="_blank" rel="noopener">Mercado Livre</a>
+          <a class="btn btn-ali" href="https://s.click.aliexpress.com/e/_c31jhrql" target="_blank" rel="noopener">AliExpress</a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-title">Fonte Chaveada 24V 20A (480W) <span class="tag">ML ~R$ 72</span></div>
+        <div class="item-meta">Muito mais barata no Brasil pelo peso!</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/12dB8jw" target="_blank" rel="noopener">Mercado Livre</a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-title">Hub USB-C OTG 100W Power Delivery</div>
+        <div class="item-meta">Liga seu celular velho (POCO F4 / Edge 60 Neo) na placa e carrega junto</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/2W6Xz5F" target="_blank" rel="noopener">Mercado Livre (~R$ 112)</a>
+          <a class="btn btn-ali" href="https://s.click.aliexpress.com/e/_c3ReFtdb" target="_blank" rel="noopener">AliExpress</a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-title">Sensor de Nivelamento Automático (CR Touch / 3D Touch)</div>
+        <div class="item-meta">ML: ~R$ 121 • AliExpress: Trianglelab 3D Touch</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/1ve57GG" target="_blank" rel="noopener">Mercado Livre</a>
+          <a class="btn btn-ali" href="https://s.click.aliexpress.com/e/_c3BCPuCl" target="_blank" rel="noopener">AliExpress</a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-title">Kit 3× Endstops (Fim de Curso X e Y) <span class="tag">ML ~R$ 27</span></div>
+        <div class="item-meta">Com cabos inclusos (já sobra 1 reserva)</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/1tick2i" target="_blank" rel="noopener">Mercado Livre</a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-title">Módulo Laser CNC + Conversor Nível Lógico 3,3V ↔ 5V</div>
+        <div class="item-meta">Opcional 2 em 1 • Conversor kit 10 unid. ML: ~R$ 36</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/1765cKV" target="_blank" rel="noopener">Laser ML (~R$ 849)</a>
+          <a class="btn btn-ali" href="https://s.click.aliexpress.com/e/_c3qzuvaH" target="_blank" rel="noopener">LASER TREE Ali</a>
+          <a class="btn btn-ml" href="https://meli.la/1ov76xr" target="_blank" rel="noopener">Conversor ML</a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-title">Filamento PETG Preto 1,75mm (1 kg) <span class="tag">ML ~R$ 75</span></div>
+        <div class="item-meta">Masterprint • Entrega rápida nacional</div>
+        <div class="links">
+          <a class="btn btn-ml" href="https://meli.la/1WypYZ4" target="_blank" rel="noopener">Mercado Livre</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>OHF Hybrid Studio • Links de afiliado podem gerar comissão sem custo extra pra você.</footer>
+  </div>
+</body>
+</html>
